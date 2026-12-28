@@ -30,8 +30,8 @@
         <logback-version>1.5.12</logback-version>
         <lombok-version>1.18.34</lombok-version>
         <judo-tatami-core-version>1.1.4.20261227_090715_e1b98715_develop</judo-tatami-core-version>
-        <judo-tatami-jsl-version>1.1.4.20261228_103501_6dbd34b8_develop</judo-tatami-jsl-version>
-        <judo-runtime-core-version>1.0.6.20261228_102830_6da7ee19_develop</judo-runtime-core-version>
+        <judo-tatami-jsl-version>1.1.4.20261228_164914_67d6e9e9_develop</judo-tatami-jsl-version>
+        <judo-runtime-core-version>1.0.6.20261228_160926_295296d8_develop</judo-runtime-core-version>
 
         <!-- Code Quality-->
         <sonar-maven-plugin-version>3.9.1.2184</sonar-maven-plugin-version>
