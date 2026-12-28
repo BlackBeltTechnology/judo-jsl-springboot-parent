@@ -135,7 +135,6 @@ flowchart TD
 
 | Workflow | Purpose |
 |----------|---------|
-| `build-dependabot.yml` | Runs `mvn clean install` for Dependabot PRs (skips main build) |
 | `bump-version.yml` | Updates `pom.xml` version (manual or automated) |
 | `create-release-tagged.yml` | Handles releases from version tags |
 | `delete-old-draft-releases.yml` | Cleans up stale draft GitHub releases |
