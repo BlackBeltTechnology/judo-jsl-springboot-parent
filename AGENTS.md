@@ -42,10 +42,10 @@ aggregator ecosystem.
   `judo-tatami-asm2rdbms`, the Liquibase meta-model, Spring Boot starter, data-jdbc
   starter, logging starter and test starter, Atomikos JTA (`transactions-jta`,
   `transactions-jdbc` 4.0.6, `transactions-spring-boot3-starter` 6.0.0), EMF
-  (Ecore 2.38.0, Common 2.41.0, XMI 2.16.0), Lombok 1.18.34, Guava 30.0-jre,
+  (Ecore 2.38.0, Common 2.41.0, XMI 2.16.0), Lombok 1.18.48, Guava 30.0-jre,
   Gson 2.9.0, HSQLDB 2.6.1, and the SLF4J 2.0.16 / Logback 1.5.12 stack with the
   `jul-to-slf4j`, `sysout-over-slf4j` and `liquibase-slf4j` bridges.
-- **Test stack.** JUnit Jupiter 5.8.2 (api/engine/params), Mockito 4.8.0 (+
+- **Test stack.** JUnit Jupiter 5.8.2 (api/engine/params), Mockito 5.25.0 (+
   jupiter integration), Hamcrest 2.2, `jcabi-log`, and Spring Boot test starter
   (with `org.ow2.asm:asm` excluded and re-pinned to 9.8 at test scope).
 - **Surefire JVM configuration**, applied automatically:
@@ -57,7 +57,7 @@ aggregator ecosystem.
   ```
   plus `trimStackTrace=false` and `logback.configuration` pointed at
   `${maven.multiModuleProjectDirectory}/logback-test.xml`.
-- **Coverage and CI-friendly versioning.** JaCoCo 0.8.12 (`prepare-agent` +
+- **Coverage and CI-friendly versioning.** JaCoCo 0.8.16 (`prepare-agent` +
   `report`, agent property `jacoco.agent`) and `flatten-maven-plugin` 1.3.0 in
   `resolveCiFriendliesOnly` mode run in the parent's own build, so `${revision}`
   is resolved into the deployed POM (`.flattened-pom.xml`).
@@ -118,7 +118,7 @@ JSL artifacts `judo-tatami-jsl-jsl2psm` and `judo-tatami-jsl-workflow` at
 | `slf4j-version`, `logback-version`, `lombok-version` | 2.0.16 / 1.5.12 / 1.18.34. |
 | `logback-test-config` | `${maven.multiModuleProjectDirectory}/logback-test.xml`, handed to Surefire as `logback.configuration`; this is the logging configuration used during `mvn test`. |
 | `project-repositoryId` | `BlackBeltTechnology/judo-jsl-springboot-parent`; feeds `<url>`, `<scm>` and `<issueManagement>`. |
-| `sonar.*`, `jacoco.version` | Code-quality wiring (JaCoCo 0.8.12, Java language, jacoco coverage plugin). |
+| `sonar.*`, `jacoco.version` | Code-quality wiring (JaCoCo 0.8.16, Java language, jacoco coverage plugin). |
 
 ### Profiles — trigger and effect
 
