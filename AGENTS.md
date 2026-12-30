@@ -288,3 +288,13 @@ dependency addition or plugin-config change here silently changes the build of
 every inheriting JUDO JSL application. Treat an edit as a release action:
 confirm the coordinate exists in the imported BOMs before pinning it by hand,
 and prefer moving a version into the BOM upstream over declaring it here.
+
+<!-- dox-check -->
+## Pull request check for `AGENTS.md` rows
+
+A check fails a pull request when a changed file's row was not updated, a file has no row, or a row names a
+missing file. Run it before you push: `python3 .github/scripts/check-dox.py --base origin/develop`
+(`origin/master` in a repository without `develop`).
+
+Row still right after the change? Put this in the last lines of a commit message, only after reading the row:
+`Dox-Unchanged: <reason>`
